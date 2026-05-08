@@ -1,0 +1,14 @@
+C:\razor\ConsoleApp19\bin\Debug\net8.0\ConsoleApp19.exe
+C:\razor\ConsoleApp19\bin\Debug\net8.0\ConsoleApp19.deps.json
+C:\razor\ConsoleApp19\bin\Debug\net8.0\ConsoleApp19.runtimeconfig.json
+C:\razor\ConsoleApp19\bin\Debug\net8.0\ConsoleApp19.dll
+C:\razor\ConsoleApp19\bin\Debug\net8.0\ConsoleApp19.pdb
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.GeneratedMSBuildEditorConfig.editorconfig
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.AssemblyInfoInputs.cache
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.AssemblyInfo.cs
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.csproj.CoreCompileInputs.cache
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.dll
+C:\razor\ConsoleApp19\obj\Debug\net8.0\refint\ConsoleApp19.dll
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.pdb
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ConsoleApp19.genruntimeconfig.cache
+C:\razor\ConsoleApp19\obj\Debug\net8.0\ref\ConsoleApp19.dll
